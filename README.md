@@ -42,34 +42,9 @@ My experience spans insurance, financial applications and web platforms. I'm cur
 
 <img alt="React, Next.js, Angular, Astro and Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,angular,astro,tailwind" />
 
-## Selected public work
-
-| Project | Description |
-| :--- | :--- |
-| [formsy-kit](https://github.com/pieshna/formsy-kit) | React components and utilities for building forms. |
-| [EduSafe](https://github.com/pieshna/EduSafe) | Earlier software project, part of my engineering journey. |
-
-Explore more work and professional projects at **[pieshna.dev](https://pieshna.dev)**. Some enterprise projects are private.
-
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/pieshna">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pieshna&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
-      <img alt="GitHub statistics (public activity)" src="https://github-readme-stats.vercel.app/api?username=pieshna&amp;show_icons=true&amp;theme=default&amp;hide_border=true" />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/pieshna">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=pieshna&amp;theme=github-dark-blue&amp;hide_border=true" />
-      <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=pieshna&amp;theme=default&amp;hide_border=true" />
-    </picture>
-  </a>
-</p>
+[View my contributions and coding activity](https://github.com/pieshna#contributions).
 
 ---
 
