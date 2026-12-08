@@ -44,7 +44,6 @@ My experience spans insurance, financial applications and web platforms. I'm cur
 ## GitHub statistics
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pieshna&amp;theme=github_dark" alt="GitHub statistics" />
   <img src="https://streak-stats.demolab.com/?user=pieshna&amp;theme=github-dark-blue&amp;hide_border=true" alt="GitHub contribution streak" />
 </p>
 
