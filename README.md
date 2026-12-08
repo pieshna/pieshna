@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://pieshna.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-pieshna.dev-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/pieshna"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-pieshna-24292f?style=for-the-badge&logo=github&logoColor=white" /></a>
   <img alt="Based in Guatemala" src="https://img.shields.io/badge/Based_in-Guatemala-334155?style=for-the-badge" />
 </p>
 
@@ -16,9 +15,9 @@ My experience spans insurance, financial applications and web platforms. I'm cur
 
 ## Engineering focus
 
-| **Software architecture** | **Data engineering** | **DevOps** |
-| :--- | :--- | :--- |
-| REST APIs, modular services and asynchronous processing | ETL, data validation, data modeling and Oracle–PostgreSQL integration | Containers, CI/CD, Linux and production deployments |
+- **Software architecture** — REST APIs, modular services and asynchronous processing.
+- **Data engineering** — ETL, data validation, data modeling and Oracle–PostgreSQL integration.
+- **DevOps** — Containers, CI/CD, Linux and production deployments.
 
 ## Technology toolkit
 
